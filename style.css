@@ -93,6 +93,20 @@ h2 { font-size: clamp(1.3rem, 3vw, 2rem); color: var(--muted); margin: .4rem 0 1
 .chips { list-style: none; display: flex; flex-wrap: wrap; gap: .6rem; }
 .chips li { border: 1px solid var(--border); padding: .45rem 1rem; border-radius: 8px; background: var(--card); }
 
+/* ===== Contact form ===== */
+.contact-form { display: flex; flex-direction: column; gap: 1rem; max-width: 640px; }
+.contact-form .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.contact-form label { display: flex; flex-direction: column; gap: .35rem; font-size: .9rem; color: var(--muted); }
+.contact-form input, .contact-form textarea {
+  font: inherit; color: var(--text); background: var(--card);
+  border: 1px solid var(--border); border-radius: 8px; padding: .7rem .9rem;
+}
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--accent); border-color: transparent; }
+.contact-form button { align-self: flex-start; cursor: pointer; font: inherit; }
+.form-note { font-size: .85rem; color: var(--muted); }
+.hidden { display: none; }
+@media (max-width: 640px) { .contact-form .row { grid-template-columns: 1fr; } }
+
 footer { text-align: center; padding: 2rem; color: var(--muted); font-size: .9rem;
   border-top: 1px solid var(--border); }
 

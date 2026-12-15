@@ -1,0 +1,21 @@
+# Netlify settings, read automatically on every deploy.
+[build]
+  publish = "."        # folder to serve (the repo root); no build command needed
+
+# Security headers added to every response
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Cache CSS/JS for a day
+[[headers]]
+  for = "/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+[[headers]]
+  for = "/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

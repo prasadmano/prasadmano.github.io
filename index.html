@@ -71,8 +71,21 @@
     <!-- ========== CONTACT ========== -->
     <section id="contact" class="section reveal">
       <h3 class="section-title">Get in touch</h3>
-      <p>Interested in automation for your business or want to collaborate?</p>
-      <a class="btn primary" href="https://github.com/prasadmano" target="_blank" rel="noopener">Message me on GitHub</a>
+      <p>Interested in automation for your business or want to collaborate? Send me a message.</p>
+      <!-- Netlify Forms: the "data-netlify" attribute tells Netlify to collect submissions.
+           No backend code needed: Netlify detects this form when it deploys the site. -->
+      <form name="contact" method="POST" action="/success.html" data-netlify="true"
+            netlify-honeypot="bot-field" class="contact-form" id="contactForm">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden"><label>Don't fill this in: <input name="bot-field"></label></p>
+        <div class="row">
+          <label>Name<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+        </div>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn primary">Send message</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
     </section>
   </main>
 

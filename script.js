@@ -87,3 +87,13 @@ document.getElementById("host").textContent =
   h.endsWith("vercel.app") ? "Vercel" :
   h.includes("web.app") || h.includes("firebaseapp") ? "Firebase" :
   h.includes("cloudfront") || h.includes("amazonaws") ? "AWS" : "the cloud";
+
+// ===== 8. Contact form only works where a server can receive it =====
+// GitHub Pages only serves static files, so it can't accept form submissions.
+// Netlify reads the form when it deploys and stores submissions for us.
+const form = document.getElementById("contactForm");
+if (h.endsWith("github.io")) {
+  document.getElementById("formNote").innerHTML =
+    'This GitHub Pages copy can\'t receive messages. Use the <a href="https://prasadmano.netlify.app/#contact">Netlify version</a>.';
+  form.querySelector("button").disabled = true;
+}
