@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prasad Mano | Automation & Python Developer</title>
+  <meta name="description" content="Portfolio of Prasad Mano: Python automation, data tools and AI content projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <header class="nav">
+    <a href="#top" class="logo">PM<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="themeToggle" aria-label="Toggle light/dark theme">☀️</button>
+  </header>
+
+  <main id="top">
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+      <p class="eyebrow">Hi, I'm</p>
+      <h1>Prasad Mano</h1>
+      <h2>I build <span id="typed" class="accent"></span><span class="cursor">|</span></h2>
+      <p class="lead">Python developer from India who turns repetitive work into automated workflows,
+        from accounting data pipelines to AI-generated Tamil content.</p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">See my work</a>
+        <a href="https://github.com/prasadmano" target="_blank" rel="noopener" class="btn">GitHub ↗</a>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section reveal">
+      <h3 class="section-title">About me</h3>
+      <p>I enjoy finding the boring, manual parts of a job and writing code that does them for me.
+        My work spans computer vision, web scraping, business automation for accounting firms,
+        and automated YouTube content pipelines.</p>
+      <p>This site is part of my <strong>cloud learning journey</strong>: the same portfolio
+        is being deployed to GitHub Pages, Netlify, Firebase and AWS.</p>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section reveal">
+      <h3 class="section-title">Projects</h3>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="automation">Automation</button>
+        <button class="filter" data-filter="ai">AI / Vision</button>
+        <button class="filter" data-filter="content">Content</button>
+      </div>
+      <div class="grid" id="projectGrid"><!-- cards are added by script.js --></div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section reveal">
+      <h3 class="section-title">Skills</h3>
+      <ul class="chips">
+        <li>Python</li><li>Automation</li><li>Google Sheets API</li><li>Tally</li>
+        <li>Web scraping</li><li>OpenCV</li><li>Kivy</li><li>HTML / CSS / JS</li>
+        <li>Git & GitHub</li><li>Cloud hosting (learning)</li>
+      </ul>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section reveal">
+      <h3 class="section-title">Get in touch</h3>
+      <p>Interested in automation for your business or want to collaborate?</p>
+      <a class="btn primary" href="https://github.com/prasadmano" target="_blank" rel="noopener">Message me on GitHub</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Prasad Mano · Hosted on <span id="host">the cloud</span> ☁️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
